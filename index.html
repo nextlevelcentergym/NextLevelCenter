@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <title>Next Level Center</title>
+    
+    
+
+
+    <style>
+       .nav-link:hover {
+    color: black;
+   background-color: rgb(231, 95, 45);
+   border-radius: 6px;
+   height: 40px;
+   width: auto;
+   transition: all 0.3s ease;
+   user-select: none;
+  }
+
+
+ .nav-link {
+color: white;
+ user-select: none;
+ margin-right: 10px;
+ border-bottom: 1px solid rgb(231, 95, 45);
+ max-width: 100%;
+ }
+
+
+
+
+.borde {
+border-bottom: solid rgb(231, 95, 45);
+
+
+
+
+}
+    </style>
+
+</head id="#index">
+<body class="cuerpo">
+
+
+    <header style="user-select: none;">
+<nav class="navbar navbar-expand-lg p-0 nav-bar-custom navbar-dark bg-dark borde fixed-top">
+
+
+  <div class="container-fluid">
+    <!-- Logo y el nombre del gym :V -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="ChatGPT Image Nov 3, 2025, 08_16_08 PM.png" alt="Logo" class="me-2 rounded-circle " style="user-select: none; height: 100px;">
+       <span style="color:#ffffff; font-weight: bolder; user-select: none;">Next Level</span>
+          <span style="color: rgb(240, 106, 57);; font-weight: bolder; user-select: none;" class="ms-1">Center</span>
+    </a>
+
+
+ 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <!-- links :v:Vv: -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link ms-4" href="#ubicacion">Ubicación</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-4" href="#servicios">Servicios</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-4" href="#preguntas">Preguntas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-4" href="#footer">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+</header>
+
+<!-- Carruselll -->
+ <section class="carrusel" style="user-select: none;">
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"s aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="WhatsApp Image 2025-11-17 at 20.54.59.jpeg" class="d-block w-100" alt="imagengym">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Entrenamientos</h5>
+        <p>Somos un Gimnasio dedicado a deportistas de alto rendimiento</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="fondolucas.jpeg" class="d-block w-100" alt="interiorgym">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Bienestar y resultados</h5>
+        <p>No se trata solo de levantar pesas, sino de construir una mejor versión de vos. En nuestro gimnasio te ayudamos a alcanzar tus metas con rutinas personalizadas</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="laburando.jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Superá tus límites</h5>
+        <p>Cada día es una nueva oportunidad para demostrarte de lo que sos capaz. En nuestro gimnasio te esperamos con la mejor energía</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+
+
+
+
+<style>
+body {
+scroll-behavior: smooth;
+
+
+}
+
+.ubicacion1 {
+  color: #000;
+  font-weight: bolder;
+  user-select: none;
+  font-size: 1.8rem;
+}
+
+.ubicacion2 {
+  color: orange;
+  font-weight: bolder;
+  user-select: none;
+  font-size: 1.8rem;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.sep {
+  background-image: url(fondogym.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  margin: auto;
+  width: 95%;
+  min-height: 150px;
+
+  padding: 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Animación suave */
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* LINK */
+.sep .link2 {
+  font-size: 1.7rem;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  line-height: 1.2;
+  max-width: 90%;
+}
+
+
+/* --------------- RESPONSIVE ---------------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+  .ubicacion-txt,
+  .ubicacion-ciudad {
+    font-size: 1.5rem;
+  }
+
+  .sep {
+    min-height: 130px;
+    padding: 30px 15px;
+  }
+
+  .sep .link2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+
+  .ubicacion-txt,
+  .ubicacion-ciudad {
+    font-size: 1.2rem;
+  }
+
+  .sep {
+    min-height: 110px;
+    padding: 25px 10px;
+    border-radius: 10px;
+  }
+
+  .sep .link2 {
+    font-size: 1.15rem;
+  }
+}
+
+
+
+
+  .carousel-item {
+    height: 500px; 
+  }
+
+  .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .test {
+ color: orangered;
+ background-color: orangered;
+
+  }
+
+  .carousel-indicators [data-bs-target] {
+    background-color: orange;
+  }
+
+  
+  .carousel-indicators .active {
+    background-color: darkorange;
+  }
+
+  .carousel-item {
+  color: black;
+
+  }
+
+  .carrusel {
+margin-top: 110px;
+
+  }
+
+
+.preguntas {
+  text-align: left;
+  font-size: 2rem;
+  line-height: 1.2;
+  display: block;
+  flex-wrap: wrap;
+  gap: 100px;
+  margin-top: 100px;
+}
+
+.accordion-item {
+width: 50%;
+margin: auto;
+background-color: rgb(255, 255, 255);
+
+}
+
+
+.link2 a:hover {
+background-color: orangered;
+color: black;
+
+}
+
+.sep {
+background-image: url(fondogym.jpeg);
+  background-size: cover;
+    background-repeat: no-repeat; 
+  background-position: center; 
+ 
+
+  margin: auto;
+  max-width: 95%;
+  height: 160px;          
+  padding: 40px 20px;         
+  border-radius: 12px;
+  text-align: center;
+
+  display: flex;               
+  align-items: center;
+  justify-content: center;
+}
+
+
+.sep .link2 {
+  font-size: 1.6rem;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  width: 40%;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .sep {
+    height: 130px;
+    padding: 30px 15px;
+  }
+
+  .sep .link2 {
+    font-size: 1.3rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .sep {
+    height: 110px;
+    padding: 25px 10px;
+  }
+
+  .sep .link2 {
+    font-size: 1.1rem;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.link2 {
+  display: inline-block;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  color: orangered;
+}
+
+
+.link2:hover {
+  background-color: orangered;
+  color: white;
+  transform: scale(1.02);
+  color: black;
+}
+
+.principal-vertical {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+  justify-items: center;
+  align-items: stretch;
+  padding: 40px 20px;
+  background-color: #ffffff;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.card-vertical {
+  position: relative;
+  width: 300px;
+  height: 440px;
+  margin-bottom: 100px;
+  border-radius: 15px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-vertical:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(255,69,0,0.6);
+}
+
+.card-vertical::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(22, 22, 22, 0.3), rgba(0,0,0,0.8));
+  z-index: 1;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: 20px;
+}
+
+.overlay h3 {
+  margin: 0 0 10px;
+  font-size: 1.5em;
+  color: orangered;
+}
+
+.overlay p {
+  font-size: 0.95em;
+  line-height: 1.5;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .principal-vertical {
+    grid-template-columns: 1fr;
+  }
+  .card-vertical {
+    width: 90%;
+  }
+}
+
+.encabezado-main {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+.titulo-main {
+  color: orangered;
+  font-size: 2.4em;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px #000;
+  margin-bottom: 10px;
+  user-select: none;
+}
+
+.subtitulo-main {
+  color: #f1f1f1;
+  font-size: 1.1em;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  user-select: none;
+}
+
+
+ 
+.accordion-item {
+  border: 1px solid #db5b20;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.accordion-button {
+  padding: 18px;
+}
+
+
+
+
+
+
+</style>
+
+<section class="link1" id="ubicacion">
+  <span class="ubicacion1">Encontranos en</span>
+  <span class="ubicacion2 ms-1">Villa Constitución</span>
+</section>
+
+<div class="sep">
+  <a href="seccion6.html" class="link2">¡Conocenos acá!</a>
+</div>
+
+
+<section class="link1">
+  <span style="color:#000000; font-weight: bolder; user-select: none;" id="servicios">
+   Todo lo que tenemos
+  </span>
+  <span style="color: orange; font-weight: bolder; user-select: none;" class="ms-1">
+    para vos.
+  </span>
+  <p style="font-size: medium; margin-top: 10px;" > Conocé nuestros planes, horarios, entrenadores y tienda fit. Todo lo que necesitás para alcanzar tus objetivos está en un solo lugar</p>
+</section>
+
+
+
+
+
+
+
+
+<main class="principal-vertical">
+
+  <a href="seccion3.html" class="card-vertical" style="background-image: url('lucas4.JPG');">
+    <div class="overlay">
+      <h3>Planes</h3>
+      <p>Elegí el plan que mejor se adapte a vos ¡Entrená sin límites!</p>
+    </div>
+  </a>
+
+  <a href="seccion2.html" class="card-vertical" style="background-image: url('WhatsApp\ Image\ 2025-11-18\ at\ 22.27.48.jpeg');">
+    <div class="overlay">
+      <h3>Horarios</h3>
+      <p>Entrená en el horario que más te convenga.</p>
+    </div>
+  </a>
+
+  <a href="seccion4.html" class="card-vertical" style="background-image: url(caralucas.jpeg);">
+    <div class="overlay">
+      <h3>Entrenador</h3>
+      <p>Contacta con un entrenador profesional que te guía en cada etapa de tu entrenamiento.</p>
+    </div>
+  </a>
+
+  <a href="seccion5.html" class="card-vertical" style="background-image: url(lucas3.JPG);">
+    <div class="overlay">
+      <h3>Beneficios</h3>
+      <p>Un espacio cómodo, seguro y motivador para que mejores tu salud, tu energía y tu cuerpo día a día.</p>
+    </div>
+  </a>
+
+</main>
+
+
+
+
+
+
+
+
+
+<section class="link1" id="preguntas">
+  <span style="color:#000000; font-weight: bolder; user-select: none;">
+ Preguntas
+  </span>
+  <span style="color: orange; font-weight: bolder; user-select: none;" class="ms-1">
+   Frecuentes
+  </span>
+  <p style="font-size: medium; margin-top: 10px;" > Respondemos las dudas más comunes sobre nuestros planes y servicios para que empieces a entrenar sin complicaciones.
+</p>
+</section>
+
+<div class="accordion accordion-flush" id="accordionFlushExample" style="max-width: 100%; margin:auto; margin-bottom: 100px;">
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">
+        ¿Necesito experiencia previa para entrenar?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        No, no necesitás experiencia. Nuestros entrenadores te guiarán paso a paso para que empieces con ejercicios adaptados a tu nivel.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo">
+        ¿Qué métodos de pago aceptan?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+         Aceptamos efectivo, débito, crédito, transferencias y Mercado Pago.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree">
+        ¿Qué necesito llevar para entrenar?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        Solo necesitás ropa deportiva cómoda, zapatillas adecuadas y una toalla. Si querés, podés traer tu botella de agua reutilizable.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour">
+        ¿Puedo probar una clase antes de inscribirme?
+      </button>
+    </h2>
+    <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        ¡Sí! Podés solicitar una clase de prueba gratuita para conocer nuestras instalaciones y entrenadores antes de decidirte.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive">
+        ¿Ofrecen planes personalizados?
+      </button>
+    </h2>
+    <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        Claro. Diseñamos rutinas y planes nutricionales personalizados según tus objetivos y disponibilidad horaria.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseSix">
+        ¿Puedo congelar o pausar mi membresía?
+      </button>
+    </h2>
+    <div id="flush-collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        Sí, podés pausar tu membresía hasta 30 días por razones médicas o de viaje. Solo necesitás avisarnos con anticipación.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<footer class="footer">
+
+  <hr class="footer-line">
+
+  <div class="footer-social">
+    <p>Síguenos</p>
+    <div class="social-icons">
+      <a href="#"> </a>
+      <a href="#" ></a>
+      <a href="#" ></a>
+    </div>
+  </div>
+
+  <hr class="footer-line" id="footer">
+
+  <div class="footer-links">
+    <div>
+      <h4>Gimnasio</h4>
+      <a href="#">Quiénes somos</a>
+      <a href="#">Trabajá con nosotros</a>
+      <a href="#">Espacio del cliente</a>
+    </div>
+      <div>
+      <h4>Redes Sociales</h4>
+      <a href="https://www.instagram.com/nlc.training?igsh=MTh6OXg1N2gxYWEzOQ==" target="a_blank">Instragram</a>
+      <a href="https://www.facebook.com/nlc.entrenamiento/" target="a_blank">Facebook</a>
+      <a href="https://wa.me/543402496892" target="_blank">WhatsApp</a>
+    </div>
+    <div>
+      <h4>Compañía</h4>
+      <a href="#">Política de Privacidad</a>
+      <a href="#">Términos y Condiciones</a>
+      <a href="#">Contáctanos</a>
+    </div>
+  </div>
+</footer> 
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  </body>
+</html>

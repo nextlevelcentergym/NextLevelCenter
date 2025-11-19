@@ -1,0 +1,301 @@
+
+
+
+.footer {
+  background-color: #000000;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px 40px;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 10px;
+}
+
+
+
+.footer-line {
+  width: 90%;
+  margin: 20px auto;
+  border: 0;
+  border-top: 1px solid #ffffff;
+}
+
+.footer-social p {
+  font-size: 1.1em;
+  color: #f1f1f1;
+  margin-bottom: 9px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-icons a {
+  color: #fff;
+}
+
+.social-icons a:hover {
+  color: orangered;
+}
+
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-links div {
+  text-align: left;
+  min-width: 160px;
+}
+
+.footer-links h4 {
+  color: orangered;
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  display: block;
+  color: #f8f7f7;
+  font-size: 0.95em;
+  margin-bottom: 6px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: orangered;
+}
+
+
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  .footer-links div {
+    text-align: center;
+  }
+}
+
+
+
+
+.horarios-section {
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+              url(WhatsApp\ Image\ 2025-11-17\ at\ 20.54.59.jpeg) center/cover no-repeat;
+  min-height: 100vh;
+}
+
+.titulo-horarios {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ff6600;
+  letter-spacing: 2px;
+}
+
+.subtitulo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #a0a0ff;
+}
+
+.text-orange {
+  color: #ff6600;
+}
+
+.horarios-bloque {
+  background-color: #000000;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgb(255, 102, 0);
+  max-width: 700px;
+}
+
+.horarios-lista {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  padding: 0;
+}
+
+.horarios-lista li {
+  margin: 6px 0; 
+  text-align: center;
+}
+
+.horarios-lista .dia {
+  color: #ff8533;
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.btn-orange {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-orange:hover {
+  background-color: #ff8533;
+}
+
+@media (max-width: 576px) {
+  .titulo-horarios {
+    font-size: 2.2rem;
+  }
+
+  .horarios-bloque {
+    padding: 20px;
+  }
+
+  .subtitulo {
+    font-size: 1.2rem;
+  }
+
+  .horarios-lista {
+    font-size: 1rem;
+  }
+}
+
+.horarios-bloque {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+ body {
+      background: linear-gradient(180deg, #1f1f1f 0%, #000000 100%);
+      font-family: 'Roboto', sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    h2 {
+      color: #ff6600;
+      font-weight: 900;
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+    h4 {
+      color: #ff8533;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+
+    .paquetes-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .subtitulo {
+      color: #ffb366;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+
+    .card-paquete {
+      background-color: #f7f7f7;
+      color: #000;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 102, 0, 0.25);
+      padding: 25px;
+      margin: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-paquete:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 35px rgba(255, 102, 0, 0.45);
+    }
+
+    .precio {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #ff6600;
+    }
+
+    .card-paquete ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+      text-align: left;
+    }
+
+    .card-paquete ul li {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+
+    .card-paquete ul li::before {
+      content: "✔";
+      color: #ff6600;
+      margin-right: 10px;
+    }
+
+    .combinables {
+      color: #ff6600;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-top: 30px;
+    }
+
+    .info-box {
+      background-color: #ff6600;
+      color: white;
+      font-weight: 700;
+      border-radius: 15px;
+      padding: 15px 25px;
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 1.1rem;
+    }
+
+    .footer-text {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .paquetes-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card-paquete {
+        width: 90%;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+      }
+    }
